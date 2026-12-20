@@ -1,0 +1,3 @@
+order,interface,action,source,destination,protocol,destination_port,log,description
+1,LAN,PASS,10.77.10.10,10.77.20.10,TCP,8000,yes,LAB_ALLOW_HTTP
+2,LAN,BLOCK,10.77.10.10,10.77.20.10,any,any,yes,LAB_BLOCK_OTHER

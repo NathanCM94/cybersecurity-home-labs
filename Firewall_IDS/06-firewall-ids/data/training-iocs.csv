@@ -1,0 +1,4 @@
+type,value,source,verdict,to_ids
+domain,training.invalid,synthetic-local-fixture,training-only,false
+ip-dst,192.0.2.44,synthetic-local-fixture,training-only,false
+url,https://training.invalid/lab-marker,synthetic-local-fixture,training-only,false

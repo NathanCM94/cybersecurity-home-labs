@@ -1,0 +1,1 @@
+alert http any any -> any any (msg:"LAB ONLY benign URI marker"; flow:established,to_server; http.uri; content:"/lab-marker"; startswith; sid:9000001; rev:1;)
