@@ -1,0 +1,26 @@
+test_expected_source (test_tools.AuthTests.test_expected_source) ... ok
+test_expired_window (test_tools.AuthTests.test_expired_window) ... ok
+test_fixture_count (test_tools.AuthTests.test_fixture_count) ... ok
+test_inclusive_boundary (test_tools.AuthTests.test_inclusive_boundary) ... ok
+test_invalid_threshold (test_tools.AuthTests.test_invalid_threshold) ... ok
+test_late_success_not_correlated (test_tools.AuthTests.test_late_success_not_correlated) ... ok
+test_negative_control (test_tools.AuthTests.test_negative_control) ... ok
+test_no_cross_user_mixing (test_tools.AuthTests.test_no_cross_user_mixing) ... ok
+test_out_of_order (test_tools.AuthTests.test_out_of_order) ... ok
+test_timezone_required (test_tools.AuthTests.test_timezone_required) ... ok
+test_documentation_ip (test_tools.IOCTests.test_documentation_ip) ... ok
+test_invalid_domain (test_tools.IOCTests.test_invalid_domain) ... ok
+test_invalid_ip (test_tools.IOCTests.test_invalid_ip) ... ok
+test_nontraining_namespace (test_tools.IOCTests.test_nontraining_namespace) ... ok
+test_reject_url_credentials (test_tools.IOCTests.test_reject_url_credentials) ... ok
+test_training_domain (test_tools.IOCTests.test_training_domain) ... ok
+test_training_url (test_tools.IOCTests.test_training_url) ... ok
+test_unknown_type (test_tools.IOCTests.test_unknown_type) ... ok
+test_known_bytes (test_tools.StaticTests.test_known_bytes) ... ok
+test_missing_file (test_tools.StaticTests.test_missing_file) ... ok
+test_real_benign_marker (test_tools.StaticTests.test_real_benign_marker) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.002s
+
+OK
