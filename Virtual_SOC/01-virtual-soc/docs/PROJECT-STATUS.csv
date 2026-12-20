@@ -1,0 +1,11 @@
+project,status,local_execution,evidence_review,published
+Virtual SOC,NOT YET RUN,pending,pending,no
+Wazuh SIEM,NOT YET RUN,pending,pending,no
+Windows Attack & Defence,NOT YET RUN,pending,pending,no
+Wireshark Traffic Analysis,NOT YET RUN,pending,pending,no
+Threat Intelligence,NOT YET RUN,pending,pending,no
+Firewall & IDS,NOT YET RUN,pending,pending,no
+Vulnerability Scanning,NOT YET RUN,pending,pending,no
+Malware Analysis Sandbox,NOT YET RUN,pending,pending,no
+Blue Team CTFs,NOT YET RUN,pending,pending,no
+Graylog Log Aggregation,NOT YET RUN,pending,pending,no

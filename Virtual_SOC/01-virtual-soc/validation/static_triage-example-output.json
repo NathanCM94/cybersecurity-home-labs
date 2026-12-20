@@ -1,0 +1,16 @@
+{
+  "file": "benign-analysis-sample.txt",
+  "size_bytes": 303,
+  "sha256": "960c150b1b8e0f1a2d183e6e1a9228d17537ab70ccb76af3da34924ac6a9373e",
+  "ascii_strings": [
+    "BENIGN TRAINING FIXTURE ",
+    " NOT MALWARE",
+    "This is plain text. Do not execute it or visit the fictional URL.",
+    "Fictional URL: https://training.invalid/lab-marker",
+    "Documentation IPv4: 192.0.2.44",
+    "Filename-like string: lab-notes.txt",
+    "The presence of these strings does not show file creation or network activity."
+  ],
+  "executed": false,
+  "limitation": "Strings are not observed behaviour; no threat verdict or file-type detection is provided"
+}
