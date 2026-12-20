@@ -1,0 +1,15 @@
+{"@timestamp": "2026-01-01T09:00:00+00:00", "event": {"id": "auth-001", "action": "authentication_failure"}, "source": {"ip": "192.0.2.10"}, "user": {"name": "lab-admin"}, "synthetic": true}
+{"@timestamp": "2026-01-01T09:00:00+00:00", "event": {"id": "auth-010", "action": "authentication_failure"}, "source": {"ip": "192.0.2.20"}, "user": {"name": "lab-student"}, "synthetic": true}
+{"@timestamp": "2026-01-01T09:00:30+00:00", "event": {"id": "auth-002", "action": "authentication_failure"}, "source": {"ip": "192.0.2.10"}, "user": {"name": "lab-admin"}, "synthetic": true}
+{"@timestamp": "2026-01-01T09:01:00+00:00", "event": {"id": "auth-003", "action": "authentication_failure"}, "source": {"ip": "192.0.2.10"}, "user": {"name": "lab-admin"}, "synthetic": true}
+{"@timestamp": "2026-01-01T09:01:00+00:00", "event": {"id": "auth-011", "action": "authentication_failure"}, "source": {"ip": "192.0.2.20"}, "user": {"name": "lab-student"}, "synthetic": true}
+{"@timestamp": "2026-01-01T09:01:30+00:00", "event": {"id": "auth-004", "action": "authentication_failure"}, "source": {"ip": "192.0.2.10"}, "user": {"name": "lab-admin"}, "synthetic": true}
+{"@timestamp": "2026-01-01T09:02:00+00:00", "event": {"id": "auth-005", "action": "authentication_failure"}, "source": {"ip": "192.0.2.10"}, "user": {"name": "lab-admin"}, "synthetic": true}
+{"@timestamp": "2026-01-01T09:02:00+00:00", "event": {"id": "auth-012", "action": "authentication_success"}, "source": {"ip": "192.0.2.20"}, "user": {"name": "lab-student"}, "synthetic": true}
+{"@timestamp": "2026-01-01T09:02:30+00:00", "event": {"id": "auth-006", "action": "authentication_failure"}, "source": {"ip": "192.0.2.10"}, "user": {"name": "lab-admin"}, "synthetic": true}
+{"@timestamp": "2026-01-01T09:03:00+00:00", "event": {"id": "auth-007", "action": "authentication_failure"}, "source": {"ip": "192.0.2.10"}, "user": {"name": "lab-admin"}, "synthetic": true}
+{"@timestamp": "2026-01-01T09:03:00+00:00", "event": {"id": "auth-013", "action": "authentication_success"}, "source": {"ip": "192.0.2.20"}, "user": {"name": "lab-student"}, "synthetic": true}
+{"@timestamp": "2026-01-01T09:03:30+00:00", "event": {"id": "auth-008", "action": "authentication_failure"}, "source": {"ip": "192.0.2.10"}, "user": {"name": "lab-admin"}, "synthetic": true}
+{"@timestamp": "2026-01-01T09:04:00+00:00", "event": {"id": "auth-009", "action": "authentication_success"}, "source": {"ip": "192.0.2.10"}, "user": {"name": "lab-admin"}, "synthetic": true}
+{"@timestamp": "2026-01-01T09:04:00+00:00", "event": {"id": "auth-014", "action": "authentication_success"}, "source": {"ip": "192.0.2.20"}, "user": {"name": "lab-student"}, "synthetic": true}
+{"@timestamp": "2026-01-01T09:05:00+00:00", "event": {"id": "auth-015", "action": "authentication_success"}, "source": {"ip": "192.0.2.20"}, "user": {"name": "lab-student"}, "synthetic": true}

@@ -1,0 +1,6 @@
+tcp.port == 8000
+http.request
+http.response.code == 200
+http.response.code == 404
+tcp.flags.syn == 1
+tcp.stream eq 0
