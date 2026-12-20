@@ -1,0 +1,23 @@
+[
+  {
+    "type": "domain",
+    "value": "training.invalid",
+    "syntax_valid": true,
+    "training_namespace": true,
+    "threat_verdict": "not assessed; syntax does not establish maliciousness"
+  },
+  {
+    "type": "ip-dst",
+    "value": "192.0.2.44",
+    "syntax_valid": true,
+    "training_namespace": true,
+    "threat_verdict": "not assessed; syntax does not establish maliciousness"
+  },
+  {
+    "type": "url",
+    "value": "https://training.invalid/lab-marker",
+    "syntax_valid": true,
+    "training_namespace": true,
+    "threat_verdict": "not assessed; syntax does not establish maliciousness"
+  }
+]

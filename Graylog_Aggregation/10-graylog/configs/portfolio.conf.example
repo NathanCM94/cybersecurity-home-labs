@@ -1,0 +1,11 @@
+# Include fragment: replace LAB_GRAYLOG_IP before use. Lab plaintext only.
+source s_portfolio_training {
+    network(ip("127.0.0.1") port(5514) transport("udp"));
+};
+destination d_portfolio_graylog {
+    network("LAB_GRAYLOG_IP" port(1514) transport("tcp"));
+};
+log {
+    source(s_portfolio_training);
+    destination(d_portfolio_graylog);
+};
