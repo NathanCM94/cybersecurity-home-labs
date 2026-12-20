@@ -1,0 +1,1 @@
+{"@timestamp": "2026-01-01T09:05:00+00:00", "event": {"id": "endpoint-001", "action": "process_start"}, "host": {"name": "lab-win"}, "user": {"name": "lab-admin"}, "process": {"name": "whoami.exe", "parent": {"name": "powershell.exe"}}, "synthetic": true}
