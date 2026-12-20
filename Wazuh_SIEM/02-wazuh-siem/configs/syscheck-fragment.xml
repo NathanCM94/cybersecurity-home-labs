@@ -1,0 +1,2 @@
+<!-- Merge this ONE element into the existing syscheck section; not a full ossec.conf. -->
+<directories check_all="yes" realtime="yes">/opt/portfolio-lab</directories>
